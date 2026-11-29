@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DompetKeluarga — Perencana Anggaran Rumah Tangga</title>
+<meta name="description" content="DompetKeluarga membantu keluarga Indonesia merencanakan anggaran bulanan: pemasukan, pengeluaran per kategori, tagihan rutin, dan target tabungan — semua dalam satu halaman, tanpa jaringan.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230b5d4e'/%3E%3Cpath d='M8 14h24v14a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2z' fill='%23f6f2e9'/%3E%3Ccircle cx='27' cy='21' r='2.4' fill='%23e8a317'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="1" y="1" width="38" height="38" rx="10" fill="#0b5d4e"/>
+        <path d="M8 14h24v14a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2z" fill="#f6f2e9"/>
+        <circle cx="27" cy="21" r="2.4" fill="#e8a317"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">DompetKeluarga</span>
+        <span class="brand-sub">Perencana Anggaran Rumah Tangga</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Bagian situs">
+      <a href="#/" data-route="overview">Ringkasan</a>
+      <a href="#/perencana" data-route="planner">Perencana</a>
+      <a href="#/transaksi" data-route="transactions">Transaksi</a>
+      <a href="#/tagihan" data-route="bills">Tagihan</a>
+      <a href="#/tujuan" data-route="goals">Tujuan Tabungan</a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="view"></main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>DompetKeluarga</strong> adalah perencana anggaran untuk Keluarga Prasetyo di Jakarta.
+    Semua angka di situs ini adalah contoh keluarga — pemasukan Rp&nbsp;22.600.000 per bulan,
+    pengeluaran November 2026 Rp&nbsp;22.200.000 — dan setiap angka dihitung dari daftar transaksi yang sama,
+    jadi totalnya selalu cocok.</p>
+    <p class="footer-note">Situs statis: bekerja sepenuhnya luring, tanpa permintaan jaringan,
+    tanpa pelacak, dan perubahan yang Anda buat tersimpan di sesi peramban ini saja.</p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
